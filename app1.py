@@ -17,7 +17,7 @@ st.set_page_config(
     layout="centered"
 )
 
-MODEL_PATH = r"C:\Users\mahesh\OneDrive\Desktop\Deployement_demo\Logistic_model (1).pkl"
+MODEL_PATH = "Logistic_model (1).pkl"
 
 FEATURES = [
     "Pregnancies",
